@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Shop Cani & Gatti | Tudo para Cães e Gatos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo-link">
+                <img src="caniegattipetshop.jpg" alt="Logo Pet Shop Cani & Gatti" class="logo-img">
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#inicio">Início</a>
+                <a href="#especies">Cães & Gatos</a>
+                <a href="#servicos">Banho & Tosa</a>
+                <a href="#loja">Loja Online</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#agendar" class="btn-agendar-top">Agendar</a>
+                <button class="cart-btn" id="openCartBtn" aria-label="Abrir Carrinho">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <section id="inicio" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-badge"><i class="fas fa-paw"></i> PET SHOP CANI & GATTI</span>
+                <h1>Alegria, saúde e carinho para <span>cães e gatos</span></h1>
+                <p>No <strong>Cani & Gatti</strong>, cada detalhe é pensado para o universo canino e felino: rações selecionadas, arranhadores, brinquedos, higiene suave e banho com muito amor.</p>
+                <div class="hero-buttons">
+                    <a href="#loja" class="btn btn-white"><i class="fas fa-store"></i> Ir para a Loja</a>
+                    <a href="#agendar" class="btn btn-purple"><i class="fas fa-calendar-check"></i> Agendar Banho & Tosa</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=80" alt="Cachorros felizes correndo" class="hero-main-img">
+                <div class="hero-card-cat">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=300&q=80" alt="Gato fofo">
+                    <div>
+                        <strong>Linha Felina & Canina</strong>
+                        <span>Tudo em um só lugar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Espaço Cães & Gatos -->
+    <section id="especies" class="species">
+        <div class="container">
+            <div class="section-title">
+                <span>UNIVERSO PET</span>
+                <h2>Cuidamos do seu Cão e do seu Gato</h2>
+                <p>Ambientes e produtos adaptados às necessidades de cada espécie</p>
+            </div>
+
+            <div class="species-grid">
+                <div class="species-card">
+                    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=600&q=80" alt="Cachorro alegre">
+                    <div class="species-info">
+                        <h3>Para Cães (Cani)</h3>
+                        <p>Rações para filhotes, adultos e sêniores, mordedores resistentes, coleiras, peitorais, tapetes higiênicos e banhos energizantes.</p>
+                        <button class="btn-filter-jump" onclick="filtrarPorCategoria('caes')">Ver itens para Cães <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="species-card">
+                    <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=600&q=80" alt="Gato curioso">
+                    <div class="species-info">
+                        <h3>Para Gatos (Gatti)</h3>
+                        <p>Sachês e rações especiais, arranhadores, brinquedos com catnip, areias sanitárias de alto rendimento e manejo tranquilo.</p>
+                        <button class="btn-filter-jump" onclick="filtrarPorCategoria('gatos')">Ver itens para Gatos <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços de Banho e Tosa -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <div class="section-title">
+                <span>ESTÉTICA & CUIDADO</span>
+                <h2>Banho & Tosa Cani & Gatti</h2>
+                <p>Profissionais atenciosos e produtos suaves para deixar seu pet limpo e cheiroso</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=600&q=80" alt="Banho Canino e Felino">
+                    <div class="service-body">
+                        <h3>Banho Completo</h3>
+                        <p>Banho com água morna, shampoo adequado ao tipo de pelo, secagem segura, limpeza de ouvidos e corte de unhas.</p>
+                        <div class="service-footer">
+                            <span class="price">A partir de R$ 50,00</span>
+                            <button class="btn-small" onclick="preencherServico('Banho Completo')">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=600&q=80" alt="Tosa Higiênica e Geral">
+                    <div class="service-body">
+                        <h3>Tosa Higiênica & Geral</h3>
+                        <p>Tosa higiênica para o dia a dia ou tosa completa com acabamento caprichado e muito carinho.</p>
+                        <div class="service-footer">
+                            <span class="price">A partir de R$ 70,00</span>
+                            <button class="btn-small" onclick="preencherServico('Tosa Higiênica & Geral')">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=600&q=80" alt="Hidratação e Perfume">
+                    <div class="service-body">
+                        <h3>Hidratação & Perfumaria</h3>
+                        <p>Hidratação para maciez e brilho da pelagem com fragrâncias suaves que não incomodam o pet.</p>
+                        <div class="service-footer">
+                            <span class="price">A partir de R$ 75,00</span>
+                            <button class="btn-small" onclick="preencherServico('Hidratação & Perfumaria')">Agendar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loja Online -->
+    <section id="loja" class="shop">
+        <div class="container">
+            <div class="section-title">
+                <span>LOJA ONLINE</span>
+                <h2>Produtos Cani & Gatti</h2>
+                <p>Escolha os produtos e finalize seu pedido pelo WhatsApp em poucos cliques</p>
+            </div>
+
+            <div class="shop-controls">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="todos">Todos</button>
+                    <button class="filter-btn" data-category="caes">Cães</button>
+                    <button class="filter-btn" data-category="gatos">Gatos</button>
+                    <button class="filter-btn" data-category="racoes">Rações & Petiscos</button>
+                    <button class="filter-btn" data-category="brinquedos">Brinquedos & Conforto</button>
+                </div>
+
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Buscar produto...">
+                </div>
+            </div>
+
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Agendamento -->
+    <section id="agendar" class="booking">
+        <div class="container">
+            <div class="booking-box">
+                <div class="booking-text">
+                    <span>AGENDAMENTO RÁPIDO</span>
+                    <h2>Marque o banho ou tosa do seu pet</h2>
+                    <p>Preencha os campos e envie a mensagem diretamente para o WhatsApp do Pet Shop Cani & Gatti.</p>
+                </div>
+
+                <form id="bookingForm" class="booking-form">
+                    <input type="text" id="tutorName" placeholder="Seu nome" required>
+                    <input type="text" id="petDetails" placeholder="Nome do pet (cão ou gato) e raça" required>
+                    <select id="serviceSelect" required>
+                        <option value="Banho Completo">Banho Completo</option>
+                        <option value="Tosa Higiênica & Geral">Tosa Higiênica & Geral</option>
+                        <option value="Hidratação & Perfumaria">Hidratação & Perfumaria</option>
+                    </select>
+                    <input type="date" id="bookingDate" required>
+                    <button type="submit" class="btn btn-purple full-width">
+                        <i class="fab fa-whatsapp"></i> Confirmar no WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="contato" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="caniegattipetshop.jpg" alt="Pet Shop Cani & Gatti" class="footer-logo">
+                <p>Pet Shop dedicado ao bem-estar de cães e gatos com carinho, qualidade e atendimento próximo.</p>
+                <div class="socials">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#especies">Cães & Gatos</a></li>
+                    <li><a href="#servicos">Banho & Tosa</a></li>
+                    <li><a href="#loja">Loja Online</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Atendimento</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Rua das Flores, 320 - Centro</p>
+                <p><i class="fas fa-phone"></i> (55) 99999-9999</p>
+                <p><i class="fas fa-clock"></i> Seg a Sáb: 08h30 às 19h00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pet Shop Cani & Gatti. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Carrinho Lateral -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Carrinho Cani & Gatti</h3>
+            <button id="closeCartBtn" class="close-cart" aria-label="Fechar carrinho">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div class="cart-form">
+                <input type="text" id="customerName" placeholder="Seu nome completo" required>
+                <input type="text" id="customerAddress" placeholder="Endereço ou 'Retirar na loja'" required>
+                <select id="paymentMethod">
+                    <option value="PIX">Pagamento via PIX</option>
+                    <option value="Cartão">Cartão na Entrega / Loja</option>
+                    <option value="Dinheiro">Dinheiro</option>
+                </select>
+            </div>
+            <div class="cart-total">
+                <span>Total:</span>
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+            <button id="checkoutBtn" class="btn btn-whatsapp full-width">
+                <i class="fab fa-whatsapp"></i> Finalizar Pedido no WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Toast -->
+    <div id="toast" class="toast">Produto adicionado ao carrinho!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
